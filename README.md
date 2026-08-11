@@ -1,6 +1,9 @@
 Piranha
 =======
 
+Installation via Chocolatey:
+    choco install piranha
+
 Piranha chews .Net libraries to make them portable.
 
 Usage:
